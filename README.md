@@ -47,10 +47,10 @@ timeline
     Mar 2026 : 🚀 StreamAgenda 16 commits : 🚀 todo 4 commits : 🚀 money 1 commit : 🚀 JavaPlayground 1 commit
     Feb 2026 : 🚀 StreamAgenda 4 commits
     Jan 2026 : 🚀 StreamAgenda 30 commits : 🚀 home 5 commits : 🚀 money 3 commits : 🚀 cal-app 2 commits : 🚀 profile 1 commit
-    Dec 2025 : 🚀 money 9 commits : 🚀 StreamAgenda 7 commits
+    Dec 2025 : 🚀 StreamAgenda 7 commits
 ```
 
-> 🔥 **107 commits** across **10 repos** in the last 12 months.
+> 🔥 **98 commits** across **10 repos** in the last 12 months.
 
 <details open>
 <summary>📜 Activity by project</summary>
@@ -91,14 +91,11 @@ timeline
   - [`ee57a12`](https://github.com/kumudgupta76/StreamAgenda/commit/ee57a1299855f89b47f3aec12237bbd122985b6c) Revert "UI redesign"
   - [`3b78385`](https://github.com/kumudgupta76/StreamAgenda/commit/3b78385d8d762019d29266e8d923efb78897e59a) Revert "fix radio"
   - …and 53 more commits
-- **[money](https://github.com/kumudgupta76/money)** — _last active 21 Mar 2026_  ·  🚀 13 commits
+- **[money](https://github.com/kumudgupta76/money)** — _last active 21 Mar 2026_  ·  🚀 4 commits
   - [`80e4bd6`](https://github.com/kumudgupta76/money/commit/80e4bd668f3f04575ae11ecef8b607c4b0d6e361) Update expense modes
   - [`c8e148f`](https://github.com/kumudgupta76/money/commit/c8e148f398efcc78d4ca79c563f63a735d4260d1) Update ExpenseTracker.jsx
   - [`493079f`](https://github.com/kumudgupta76/money/commit/493079f909a825ea425d7e92d11f04891f60e80a) Merge branch 'master' of https://github.com/kumudgupta76/money
   - [`7a5de10`](https://github.com/kumudgupta76/money/commit/7a5de101d34574a9df2659e52096838a8ac22e38) Update ExpenseTracker.jsx
-  - [`4f21636`](https://github.com/kumudgupta76/money/commit/4f2163633bded87b7e27043261c565762126d7aa) Update README.md
-  - [`1dfbae2`](https://github.com/kumudgupta76/money/commit/1dfbae2265e221eac453be557cb3857667f67ce5) Update ExpenseTracker.jsx
-  - …and 7 more commits
 - **[JavaPlayground](https://github.com/kumudgupta76/JavaPlayground)** — _last active 12 Mar 2026_  ·  🚀 1 commit
   - [`3c49118`](https://github.com/kumudgupta76/JavaPlayground/commit/3c49118bb297acab6d64f3cd1365d5609925d84e) parkinglot lld
 - **[todo](https://github.com/kumudgupta76/todo)** — _last active 8 Mar 2026_  ·  🚀 4 commits
@@ -114,7 +111,7 @@ timeline
 
 </details>
 
-<sub>⏱️ Auto-updated on 2026-12-20 from my GitHub commit history.</sub>
+<sub>⏱️ Auto-updated on 2026-12-21 from my GitHub commit history.</sub>
 
 <!-- TIMELINE:END -->
 
