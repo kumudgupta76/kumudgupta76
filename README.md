@@ -47,10 +47,9 @@ timeline
     Mar 2026 : 🚀 StreamAgenda 16 commits : 🚀 todo 4 commits : 🚀 money 1 commit : 🚀 JavaPlayground 1 commit
     Feb 2026 : 🚀 StreamAgenda 4 commits
     Jan 2026 : 🚀 StreamAgenda 30 commits : 🚀 home 5 commits : 🚀 money 3 commits : 🚀 cal-app 2 commits : 🚀 profile 1 commit
-    Dec 2025 : 🚀 StreamAgenda 7 commits
 ```
 
-> 🔥 **98 commits** across **10 repos** in the last 12 months.
+> 🔥 **91 commits** across **10 repos** in the last 12 months.
 
 <details open>
 <summary>📜 Activity by project</summary>
@@ -83,14 +82,14 @@ timeline
   - [`e768df3`](https://github.com/kumudgupta76/kumudgupta76/commit/e768df3b8cdfc73ff6a26971bd97e533f45a3cec) Add Commit Message to Timeline
   - [`ee9afcc`](https://github.com/kumudgupta76/kumudgupta76/commit/ee9afccd1f1e91fac0ad042b46df84b7e4b3c0b1) Fix Timeline issue
   - [`2c054af`](https://github.com/kumudgupta76/kumudgupta76/commit/2c054afb84eef8f4e98072bf47b6e561b3b1e7a7) Upgrade Profile Repo
-- **[StreamAgenda](https://github.com/kumudgupta76/StreamAgenda)** — _last active 8 May 2026_  ·  🚀 59 commits
+- **[StreamAgenda](https://github.com/kumudgupta76/StreamAgenda)** — _last active 8 May 2026_  ·  🚀 52 commits
   - [`5b08665`](https://github.com/kumudgupta76/StreamAgenda/commit/5b086654d2a3c8ce104813986e8e4456ffdb0081) Add button for presenting agenda in list mode
   - [`05391f1`](https://github.com/kumudgupta76/StreamAgenda/commit/05391f1c7f40edffec8dda5c7a82e69e77ee17f3) add white board
   - [`79e4dbe`](https://github.com/kumudgupta76/StreamAgenda/commit/79e4dbe6817a9ba758dc91be8364fdc1d12dcc26) Replace Label with span for task text display
   - [`a17c877`](https://github.com/kumudgupta76/StreamAgenda/commit/a17c8773197d51380777d7cf1b85b6d9b2480139) Revert "Add Login SignUp"
   - [`ee57a12`](https://github.com/kumudgupta76/StreamAgenda/commit/ee57a1299855f89b47f3aec12237bbd122985b6c) Revert "UI redesign"
   - [`3b78385`](https://github.com/kumudgupta76/StreamAgenda/commit/3b78385d8d762019d29266e8d923efb78897e59a) Revert "fix radio"
-  - …and 53 more commits
+  - …and 46 more commits
 - **[money](https://github.com/kumudgupta76/money)** — _last active 21 Mar 2026_  ·  🚀 4 commits
   - [`80e4bd6`](https://github.com/kumudgupta76/money/commit/80e4bd668f3f04575ae11ecef8b607c4b0d6e361) Update expense modes
   - [`c8e148f`](https://github.com/kumudgupta76/money/commit/c8e148f398efcc78d4ca79c563f63a735d4260d1) Update ExpenseTracker.jsx
@@ -111,7 +110,7 @@ timeline
 
 </details>
 
-<sub>⏱️ Auto-updated on 2026-12-31 from my GitHub commit history.</sub>
+<sub>⏱️ Auto-updated on 2027-01-01 from my GitHub commit history.</sub>
 
 <!-- TIMELINE:END -->
 
